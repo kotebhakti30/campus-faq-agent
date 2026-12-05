@@ -1,7 +1,7 @@
 # Campus FAQ Agent: Exam & Fee Rules Assistant
 
 **Live demo:** https://campus-faq-agent-dev407.vercel.app  |  **Code:** this repo
-**Portfolio write-up:** [PORTFOLIO.md](PORTFOLIO.md)
+|  **Portfolio write-up:** [PORTFOLIO.md](PORTFOLIO.md)
 
 ## Project structure
 ```
