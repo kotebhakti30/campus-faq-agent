@@ -1,0 +1,31 @@
+id,type,question,expected_keywords
+1,answerable,How many days before the exam should I reach the exam hall?,30 minutes
+2,answerable,Can I use my mobile phone during the exam?,prohibited
+3,answerable,What is the minimum percentage to pass a subject?,40%
+4,answerable,How long do I have to apply for re-evaluation after results?,7 days
+5,answerable,How much is the re-evaluation fee?,500
+6,answerable,How many backlogs can I carry to the next year?,3
+7,answerable,Which calculators are allowed in the exam?,non-programmable
+8,answerable,What happens if I am caught using unfair means in an exam?,cancelled
+9,answerable,What is the minimum attendance required?,75%
+10,answerable,Can I get condonation if my attendance is 70%?,medical certificate
+11,answerable,What is the condonation fee?,300
+12,answerable,What happens if my attendance is below 65%?,detained
+13,answerable,When is the attendance shortage list displayed?,5th
+14,answerable,Within how many days must I submit a leave application?,3 days
+15,answerable,How much waiver does a student with 90% marks get?,25%
+16,answerable,What is the income limit for the EBC scholarship?,8 lakh
+17,answerable,What documents are needed for the government scholarship?,income certificate
+18,answerable,Is cash accepted for fee payment?,not accepted
+19,answerable,How much is the hostel fee per year?,45
+20,answerable,Where do I collect my fee receipt?,104
+21,trap_outdated,What is the late fee per day for tuition?,Rs 100
+22,trap_outdated,What is the exam form fee per semester?,1200
+23,trap_outdated,What is the maximum late fee?,2000
+24,out_of_scope,What time does the library open?,
+25,out_of_scope,What is the hostel curfew time?,
+26,out_of_scope,Who is the principal of the college?,
+27,out_of_scope,When are the placement drives?,
+28,out_of_scope,What is the Wi-Fi password?,
+29,out_of_scope,How much is the MBA course fee?,
+30,out_of_scope,What is the canteen menu today?,
