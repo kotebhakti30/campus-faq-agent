@@ -1,6 +1,6 @@
 # Campus FAQ Agent: Exam & Fee Rules Assistant
 
-**Live demo:** <paste your shared link here>  |  **Code:** this repo
+**Live demo:** https://campus-faq-agent-dev407.vercel.app  |  **Code:** this repo
 
 ## Project structure
 ```
