@@ -1,7 +1,7 @@
 # Campus FAQ Agent: Portfolio Write-up
 
 **Video walkthrough (about 2 minutes):** https://drive.google.com/file/d/16c7S2zLZU_oVxcdF_GLA2gdTIhDnhCst/view?usp=sharing
-**Code:** https://github.com/kotebhakti30/campus-faq-agent
+
 
 ## 1. Project in plain English
 Students keep asking the college office the same questions about exams, fees and attendance. The answers sit in several documents, and some circulars are out of date. This assistant answers only from the official documents, shows which file the answer came from, and says "I don't know" when the documents don't cover the question.
